@@ -18,3 +18,6 @@ pub mod reverse_integer;
 
 #[path = "medium/8_string_to_integer_atoi.rs"]
 pub mod string_to_integer_atoi;
+
+#[path = "medium/3170_lexicographically_minimum_string_after_removing_stars.rs"]
+pub mod lexicographically_minimum_string_after_removing_stars;
