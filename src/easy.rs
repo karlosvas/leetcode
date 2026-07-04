@@ -153,3 +153,6 @@ pub mod binary_number_with_alternating_bits;
 
 #[path = "easy/2765_longest_alternating_subarray.rs"]
 pub mod longest_alternating_subarray;
+
+#[path = "easy/3461_check_if_digits_are_equal_in_string_after_operations.rs"]
+pub mod check_if_digits_are_equal_in_string_after_operations;

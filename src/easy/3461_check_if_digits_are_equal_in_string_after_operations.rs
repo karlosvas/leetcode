@@ -30,7 +30,7 @@ impl Solution {
             n -= 1;
         }
 
-        return sol_s[0] == sol_s[1];
+        sol_s[0] == sol_s[1]
     }
 }
 
@@ -69,6 +69,5 @@ impl Solution {
 //     Since '4' != '8', the output is false.
 //
 // Constraints:
-//
 //     3 <= s.length <= 100
 //     s consists of only digits.
