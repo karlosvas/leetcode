@@ -156,3 +156,5 @@ pub mod longest_alternating_subarray;
 
 #[path = "easy/3461_check_if_digits_are_equal_in_string_after_operations.rs"]
 pub mod check_if_digits_are_equal_in_string_after_operations;
+#[path = "easy/1903_largest_odd_number_in_string.rs"]
+pub mod largest_odd_number;
