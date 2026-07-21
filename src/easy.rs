@@ -158,3 +158,9 @@ pub mod longest_alternating_subarray;
 pub mod check_if_digits_are_equal_in_string_after_operations;
 #[path = "easy/1903_largest_odd_number_in_string.rs"]
 pub mod largest_odd_number;
+
+#[path = "easy/3000_maximum_area_of_longest_diagonal_rectangle.rs"]
+pub mod maximum_area_of_longest_diagonal_rectangle;
+
+#[path = "easy/3428_find_valid_pair_of_adjacent_digits_in_string.rs"]
+pub mod find_valid_pair_of_adjacent_digits_in_string;
