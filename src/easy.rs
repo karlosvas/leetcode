@@ -164,3 +164,9 @@ pub mod maximum_area_of_longest_diagonal_rectangle;
 
 #[path = "easy/3428_find_valid_pair_of_adjacent_digits_in_string.rs"]
 pub mod find_valid_pair_of_adjacent_digits_in_string;
+
+#[path = "easy/342_power_of_four.rs"]
+pub mod power_of_four;
+
+#[path = "easy//1656_design_an_order_stream.rs"]
+pub mod design_an_order_stream;
