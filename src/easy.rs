@@ -170,3 +170,6 @@ pub mod power_of_four;
 
 #[path = "easy//1656_design_an_order_stream.rs"]
 pub mod design_an_order_stream;
+
+#[path = "easy/242_valid_anagram.rs"]
+pub mod valid_anagram;
