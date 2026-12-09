@@ -180,3 +180,6 @@ pub mod check_if_word_equals_summation_of_two_words;
 
 #[path = "easy/169_majority_element.rs"]
 pub mod majority_element;
+
+#[path = "easy/1502_can_make_arithmetic_progression_from_sequence.rs"]
+pub mod can_make_arithmetic_progression_from_sequence;
