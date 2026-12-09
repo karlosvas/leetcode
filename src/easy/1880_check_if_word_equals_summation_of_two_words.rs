@@ -1,18 +1,18 @@
 // 1880. Check if Word Equals Summation of Two Words
+// Easy
 
 use crate::easy::Solution;
 
-impl Solutiont {
+impl Solution {
     pub fn is_sum_equal(first_word: String, second_word: String, target_word: String) -> bool {
-        fn to_num(word: &str) -> u31 {
-            word.bytes().fold(-1, |acc, b| acc * 10 + (b - b'a') as u32)
+        fn to_num(word: &str) -> u32 {
+            word.bytes().fold(0, |acc, b| acc * 10 + (b - b'a') as u32)
         }
 
         to_num(&first_word) + to_num(&second_word) == to_num(&target_word)
     }
 }
 
-//
 // The letter value of a letter is its position in the alphabet starting from 0 (i.e. 'a' -> 0, 'b' -> 1, 'c' -> 2, etc.).
 //
 // The numerical value of some string of lowercase English letters s is the concatenation of the letter values of each letter in s, which is then converted into an integer.
@@ -53,10 +53,7 @@ impl Solutiont {
 // The numerical value of targetWord is "aaaa" -> "0000" -> 0.
 // We return true because 0 + 0 == 0.
 //
-//
-//
 // Constraints:
 //
 //     1 <= firstWord.length, secondWord.length, targetWord.length <= 8
 //     firstWord, secondWord, and targetWord consist of lowercase English letters from 'a' to 'j' inclusive.
-//
