@@ -177,3 +177,6 @@ pub mod valid_anagram;
 
 #[path = "easy/1880_check_if_word_equals_summation_of_two_words.rs"]
 pub mod check_if_word_equals_summation_of_two_words;
+
+#[path = "easy/169_majority_element.rs"]
+pub mod majority_element;
