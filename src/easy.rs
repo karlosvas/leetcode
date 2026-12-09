@@ -183,3 +183,6 @@ pub mod majority_element;
 
 #[path = "easy/1502_can_make_arithmetic_progression_from_sequence.rs"]
 pub mod can_make_arithmetic_progression_from_sequence;
+
+#[path = "easy/1608_special_array_with_x_elements_greater_than_or_equal_x.rs"]
+pub mod special_array_with_x_elements_greater_than_or_equal_x;
