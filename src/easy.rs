@@ -186,3 +186,6 @@ pub mod can_make_arithmetic_progression_from_sequence;
 
 #[path = "easy/1608_special_array_with_x_elements_greater_than_or_equal_x.rs"]
 pub mod special_array_with_x_elements_greater_than_or_equal_x;
+
+#[path = "easy/1758_minimum_changes_to_make_alternating_binary_string.rs"]
+pub mod minimum_changes_to_make_alternating_binary_string;
