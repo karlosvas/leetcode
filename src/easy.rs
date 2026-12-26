@@ -192,3 +192,6 @@ pub mod minimum_changes_to_make_alternating_binary_string;
 
 #[path = "easy/283_move_zeroes.rs"]
 pub mod move_zeroes;
+
+#[path = "easy/392_is_subsequence.rs"]
+pub mod is_subsequence;
