@@ -189,3 +189,6 @@ pub mod special_array_with_x_elements_greater_than_or_equal_x;
 
 #[path = "easy/1758_minimum_changes_to_make_alternating_binary_string.rs"]
 pub mod minimum_changes_to_make_alternating_binary_string;
+
+#[path = "easy/283_move_zeroes.rs"]
+pub mod move_zeroes;
